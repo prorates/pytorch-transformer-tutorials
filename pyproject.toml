@@ -30,7 +30,7 @@ dependencies = [
 dev = [
     "ruff==0.17.3",  # keep in step with .pre-commit-config.yaml
     "mypy==1.14.1",
-    "pytest==8.3.4",
+    "pytest==9.2.0",
 ]
 # Accelerator groups — exactly one is ever installed. `cpu` is a default group, so
 # a bare `uv sync` / `uv run` does the right thing on Apple Silicon (the CPU index
