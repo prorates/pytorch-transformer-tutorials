@@ -774,7 +774,7 @@ requires-dist = [
     { name = "pyyaml", specifier = "==6.0.2" },
     { name = "tensorboard", specifier = "==2.18.0" },
     { name = "tokenizers", specifier = "==0.21.0" },
-    { name = "torchmetrics", specifier = "==1.6.1" },
+    { name = "torchmetrics", specifier = "==1.9.0" },
     { name = "tqdm", specifier = "==4.70.2" },
 ]
 
@@ -1073,7 +1073,7 @@ wheels = [
 
 [[package]]
 name = "torchmetrics"
-version = "1.6.1"
+version = "1.9.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "lightning-utilities" },
@@ -1085,9 +1085,9 @@ dependencies = [
     { name = "torch", version = "2.5.1+cpu", source = { registry = "https://download.pytorch.org/whl/cpu" }, marker = "(platform_machine != 'aarch64' and sys_platform == 'linux' and extra == 'group-29-pytorch-transformer-tutorials-cpu') or (platform_python_implementation != 'CPython' and sys_platform == 'linux' and extra == 'group-29-pytorch-transformer-tutorials-cpu') or (sys_platform != 'darwin' and sys_platform != 'linux' and extra == 'group-29-pytorch-transformer-tutorials-cpu') or (extra == 'group-29-pytorch-transformer-tutorials-cpu' and extra == 'group-29-pytorch-transformer-tutorials-cu124')" },
     { name = "torch", version = "2.5.1+cu124", source = { registry = "https://download.pytorch.org/whl/cu124" }, marker = "(platform_machine != 'aarch64' and sys_platform == 'linux' and extra == 'group-29-pytorch-transformer-tutorials-cu124') or (platform_python_implementation != 'CPython' and sys_platform == 'linux' and extra == 'group-29-pytorch-transformer-tutorials-cu124') or (extra == 'group-29-pytorch-transformer-tutorials-cpu' and extra == 'group-29-pytorch-transformer-tutorials-cu124')" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/14/c5/8d916585d4d6eb158105c21b28cd4b0ed296d74e499bf8f104368de16619/torchmetrics-1.6.1.tar.gz", hash = "sha256:a5dc236694b392180949fdd0a0fcf2b57135c8b600e557c725e077eb41e53e64", size = 540022, upload-time = "2024-12-25T23:56:42.146Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/81/34/39b8b749333db56c0585d7a11fa62a283c087bb1dfc897d69fb8cedbefb1/torchmetrics-1.9.0.tar.gz", hash = "sha256:a488609948600df52d3db4fcdab02e62aab2a85ef34da67037dc3e65b8512faa", size = 581765, upload-time = "2026-03-09T17:41:22.443Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9d/e1/84066ff60a20dfa63f4d9d8ddc280d5ed323b7f06504dbb51c523b690116/torchmetrics-1.6.1-py3-none-any.whl", hash = "sha256:c3090aa2341129e994c0a659abb6d4140ae75169a6ebf45bffc16c5cb553b38e", size = 927305, upload-time = "2024-12-25T23:56:39.175Z" },
+    { url = "https://files.pythonhosted.org/packages/c3/a2/c7f6ebf546f8f644edf0f999aa98ece106986a77a7b922316bf6414ff825/torchmetrics-1.9.0-py3-none-any.whl", hash = "sha256:bfdcbff3dd1d96b3374bb2496eb39f23c4b28b8a845b6a18c313688e0d2d9ca1", size = 983384, upload-time = "2026-03-09T17:41:19.756Z" },
 ]
 
 [[package]]
