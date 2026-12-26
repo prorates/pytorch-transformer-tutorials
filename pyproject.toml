@@ -18,7 +18,7 @@ requires-python = ">=3.12,<3.13"
 # wheel to install depends on the accelerator, not on the platform alone.
 dependencies = [
     "datasets==3.2.0",
-    "tokenizers==0.21.0",
+    "tokenizers==1.0.0",
     "torchmetrics==1.9.0",
     "tensorboard==2.22.0",
     "numpy==2.5.5",
