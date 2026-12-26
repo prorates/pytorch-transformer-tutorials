@@ -29,7 +29,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "ruff==0.17.7",  # keep in step with .pre-commit-config.yaml
-    "mypy==1.14.1",
+    "mypy==2.5.0",
     "pytest==9.2.0",
 ]
 # Accelerator groups — exactly one is ever installed. `cpu` is a default group, so
